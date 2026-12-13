@@ -1,0 +1,13 @@
+RENDER FIX - READ FIRST
+
+Upload the FILES inside this zip to the TOP level of the GitHub repo.
+app.py must be visible at the repo top level - NOT inside another folder.
+
+Render settings:
+  Build Command: echo ok
+  Start Command: python -u app.py
+  Environment: ADMIN_PASSWORD = your own strong password (never the default)
+
+The -u makes the startup lines appear in Render Logs immediately.
+After deploy, Logs should show: LifeSpring AI agent running
+Then open your Render link - the chat page should load.

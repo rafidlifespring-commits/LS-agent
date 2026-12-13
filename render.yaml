@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: lifespring-ai-agent
+    runtime: python
+    plan: free
+    buildCommand: "echo no build needed - python standard library only"
+    startCommand: "python -u app.py"
+    envVars:
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: META_VERIFY_TOKEN
+        generateValue: true
